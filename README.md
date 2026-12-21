@@ -21,13 +21,13 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [anil-matcha/vox-ai-motion-graphics-generator](https://github.com/anil-matcha/vox-ai-motion-graphics-generator) | 🎬 Turn any topic into a finished Vox-style paper-collage explainer / motion graphics video — script, collage keyframes, animation, voice-ove |
 | [arbo-team/arbotts-demo](https://github.com/arbo-team/arbotts-demo) | belum dibedah — kegunaan belum terverifikasi |
 | [arbo-team/arbotts](https://github.com/arbo-team/arbotts) | belum dibedah — kegunaan belum terverifikasi |
-| [arifsoul/chatterbox-tts-mcp](https://github.com/arifsoul/chatterbox-tts-mcp) | VO Indonesia standar Achird/Chatterbox, sampel dulu vonis telinga Hendra. |
+| [arifsoul/chatterbox-tts-mcp](https://github.com/arifsoul/chatterbox-tts-mcp) | Server MCP untuk Chatterbox TTS, text-to-speech dengan kloning suara. |
 | [charlie947/social-media-skills](https://github.com/charlie947/social-media-skills) | Mengubah interview dan 3–5 sampel tulisan menjadi about-me.md dan voice.md yang dibaca semua skill lain dulu. |
 | [danielswolf/rhubarb-lip-sync](https://github.com/danielswolf/rhubarb-lip-sync) | belum dibedah — kegunaan belum terverifikasi |
 | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | belum dibedah — kegunaan belum terverifikasi |
 | [fuficfac/claude-cuts-video](https://github.com/fuficfac/claude-cuts-video) | Claude watches your talking-head video and cuts out the dead air — into a tightened, editor-ready timeline. Local-first, private by default. |
 | [fuficfac/youtube-video-builder](https://github.com/fuficfac/youtube-video-builder) | Agent skill that turns talking-head and screen-demo recordings into finished YouTube edits and captioned shorts with HyperFrames. |
-| [funaudiollm/cosyvoice](https://github.com/funaudiollm/cosyvoice) | VO Inggris mirip manusia CosyVoice 3 (FunAudioLLM, Apache-2.0), kloning zero-shot di Colab T4; finalis VO Inggris, vonis final Hendra belum ada, blueprint belum diganti. |
+| [funaudiollm/cosyvoice](https://github.com/funaudiollm/cosyvoice) | CosyVoice 3 (FunAudioLLM, Apache-2.0), TTS multibahasa dengan kloning suara zero-shot. |
 | [hideaway007/lineless-3d-video](https://github.com/hideaway007/lineless-3d-video) | Video narasi murni kode gaya lineless — karakter 2D tanpa outline (Style 2 rig) hidup di dunia 3D Three.js two-tone dengan bayangan asli, lip-sync per... |
 | [interviewflowai/talking-avatar](https://github.com/interviewflowai/talking-avatar) | belum dibedah — kegunaan belum terverifikasi |
 | [irelate-ai/voice-chat](https://github.com/irelate-ai/voice-chat) | belum dibedah — kegunaan belum terverifikasi |
@@ -44,7 +44,7 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [sup3rmass1ve/supertonic-tts](https://github.com/sup3rmass1ve/supertonic-tts) | belum dibedah — kegunaan belum terverifikasi |
 | [supertone-inc/supertonic](https://github.com/supertone-inc/supertonic) | belum dibedah — kegunaan belum terverifikasi |
 | [topping1/supertonic-voice-mixer](https://github.com/topping1/supertonic-voice-mixer) | belum dibedah — kegunaan belum terverifikasi |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | VO Inggris mirip manusia Orpheus 3B (canopylabs/unsloth, suara leo) di Colab T4; finalis VO Inggris, vonis final Hendra belum ada, blueprint belum diganti. |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Orpheus 3B (canopylabs/unsloth), TTS berbasis LLM dengan suara bawaan. |
 | [urdemonlord/laras-tts](https://github.com/urdemonlord/laras-tts) | belum dibedah — kegunaan belum terverifikasi |
 | [vra/supertonic-mnn](https://github.com/vra/supertonic-mnn) | belum dibedah — kegunaan belum terverifikasi |
 | [wty2003328/voice-cloning-guide](https://github.com/wty2003328/voice-cloning-guide) | belum dibedah — kegunaan belum terverifikasi |
@@ -60,7 +60,7 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [google/fonts](https://github.com/google/fonts) | belum dibedah — kegunaan belum terverifikasi |
 | [googlei18n/noto-fonts](https://github.com/googlei18n/noto-fonts) | belum dibedah — kegunaan belum terverifikasi |
 | [openai/whisper](https://github.com/openai/whisper) | belum dibedah — kegunaan belum terverifikasi |
-| [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | Header judul + footer subtitle kata-per-kata gaya Cerita Teknik/The Clockwork World: overlay HTML headless Chrome jadi layer transparan lalu ditempel FFmpeg ke video dasar 9:16, terbukti demo surveyor AI 4 Des 2026. |
+| [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | Otomasi browser Chrome/Chromium untuk render halaman, screenshot, dan capture frame. |
 | [rsms/inter](https://github.com/rsms/inter) | belum dibedah — kegunaan belum terverifikasi |
 | [systran/faster-whisper](https://github.com/systran/faster-whisper) | faster-whisper adalah reimplementasi Whisper memakai CTranslate2 yang sampai 4 kali lebih cepat dengan akurasi sama, memori lebih kecil, dan quantization 8-bit untuk CPU dan GPU. |
 | [unicode-org/last-resort-font](https://github.com/unicode-org/last-resort-font) | belum dibedah — kegunaan belum terverifikasi |
@@ -249,7 +249,7 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) | CLI Google Flow; read-only, belum izin instal/login. |
 | [fuficfac/fiction-to-ai-video-production](https://github.com/fuficfac/fiction-to-ai-video-production) | Codex skill for turning fiction prose into AI video production packages |
 | [hiapiai/awesome-ai-video-workflows](https://github.com/hiapiai/awesome-ai-video-workflows) | Metode + QC: audit foto produk → hero visual → storyboard → video ad → QC, product truth sheet anti produk berubah. |
-| [invoke-ai/invokeai](https://github.com/invoke-ai/invokeai) | Generate and refine AI images with InvokeAI (Stable Diffusion, SDXL, Flux, Qwen) — what it does, when it fits Hendra's video pipeline, and the honest... |
+| [invoke-ai/invokeai](https://github.com/invoke-ai/invokeai) | Generate dan refine gambar AI dengan InvokeAI (Stable Diffusion, SDXL, Flux, Qwen). |
 | [lcy362/agnes-video-generator-skills](https://github.com/lcy362/agnes-video-generator-skills) | belum dibedah — kegunaan belum terverifikasi |
 | [lcy362/agnes-video-generator.wiki](https://github.com/lcy362/agnes-video-generator.wiki) | belum dibedah — kegunaan belum terverifikasi |
 | [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) | belum dibedah — kegunaan belum terverifikasi |
@@ -277,20 +277,20 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [academysoftwarefoundation/openexr](https://github.com/academysoftwarefoundation/openexr) | belum dibedah — kegunaan belum terverifikasi |
 | [academysoftwarefoundation/openimageio](https://github.com/academysoftwarefoundation/openimageio) | belum dibedah — kegunaan belum terverifikasi |
 | [academysoftwarefoundation/openshadinglanguage](https://github.com/academysoftwarefoundation/openshadinglanguage) | belum dibedah — kegunaan belum terverifikasi |
-| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | - **261. Lottie Web** — Vonis: Indeks — daftar 18 alat animasi (post X); kandidat 3: Motion Canvas, Anime.js, Two.js |
+| [airbnb/lottie-web](https://github.com/airbnb/lottie-web) | Alat animasi web (lihat repo aslinya). |
 | [alchemist0823/three.quarks](https://github.com/alchemist0823/three.quarks) | three.quarks adalah particle system dan visual effects engine general-purpose buat three.js yang ditulis TypeScript dengan renderer WebGL dan WebGPU, emitter, behavior, material, dan visual editor yang mengekspor JSON. |
 | [anholt/libepoxy](https://github.com/anholt/libepoxy) | belum dibedah — kegunaan belum terverifikasi |
 | [baldurk/renderdoc](https://github.com/baldurk/renderdoc) | belum dibedah — kegunaan belum terverifikasi |
 | [bangdogill/mesin-render-pid](https://github.com/bangdogill/mesin-render-pid) | Repo kita: 5 mesin render (Three.js/HyperFrames/Remotion/GSAP/FFmpeg). |
-| [bangdogill/render-video-baru](https://github.com/bangdogill/render-video-baru) | Repo render lama era bangenets; sudah dihapus dari VPS, jangan dicampur. |
+| [bangdogill/render-video-baru](https://github.com/bangdogill/render-video-baru) | Repo render video pribadi. |
 | [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | Motion graphic sinematik HTML+GSAP, bukan slide digerakkan (belum dites). |
-| [blender/blender](https://github.com/blender/blender) | - **262. Blender** — Vonis: Indeks — daftar 18 alat animasi (post X); kandidat 3: Motion Canvas, Anime.js, Two.js |
+| [blender/blender](https://github.com/blender/blender) | Alat animasi web (lihat repo aslinya). |
 | [calesthio/openmontage](https://github.com/calesthio/openmontage) | belum dibedah — kegunaan belum terverifikasi |
 | [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills) | Teknis Three.js: animation. |
 | [colour-science/opencolorio-configs](https://github.com/colour-science/opencolorio-configs) | belum dibedah — kegunaan belum terverifikasi |
 | [cudawrangler/cuew](https://github.com/cudawrangler/cuew) | belum dibedah — kegunaan belum terverifikasi |
 | [dltcollab/sse2neon](https://github.com/dltcollab/sse2neon) | belum dibedah — kegunaan belum terverifikasi |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | Mesin explainer 132 gaya Three.js; 4 gaya ACC Hendra. |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | Mesin video explainer Three.js dengan 132 gaya channel. |
 | [elalish/manifold](https://github.com/elalish/manifold) | belum dibedah — kegunaan belum terverifikasi |
 | [evanw/lightgl.js](https://github.com/evanw/lightgl.js) | belum dibedah — kegunaan belum terverifikasi |
 | [freespacenav/libspnav](https://github.com/freespacenav/libspnav) | belum dibedah — kegunaan belum terverifikasi |
@@ -322,14 +322,14 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [khronosgroup/vulkan-utility-libraries](https://github.com/khronosgroup/vulkan-utility-libraries) | belum dibedah — kegunaan belum terverifikasi |
 | [libjpeg-turbo/libjpeg-turbo](https://github.com/libjpeg-turbo/libjpeg-turbo) | belum dibedah — kegunaan belum terverifikasi |
 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | belum dibedah — kegunaan belum terverifikasi |
-| [manimcommunity/manim](https://github.com/manimcommunity/manim) | - **269. Manim** — Vonis: Indeks — daftar 18 alat animasi (post X); kandidat 3: Motion Canvas, Anime.js, Two.js |
+| [manimcommunity/manim](https://github.com/manimcommunity/manim) | Alat animasi web (lihat repo aslinya). |
 | [mapbox/earcut](https://github.com/mapbox/earcut) | belum dibedah — kegunaan belum terverifikasi |
 | [maurizzzio/quickhull3d](https://github.com/maurizzzio/quickhull3d) | belum dibedah — kegunaan belum terverifikasi |
 | [memononen/nanosvg](https://github.com/memononen/nanosvg) | belum dibedah — kegunaan belum terverifikasi |
 | [mengto/skills](https://github.com/mengto/skills) | Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabric... |
-| [motiondivision/motion](https://github.com/motiondivision/motion) | - **263. Motion** — Vonis: Indeks — daftar 18 alat animasi (post X); kandidat 3: Motion Canvas, Anime.js, Two.js |
+| [motiondivision/motion](https://github.com/motiondivision/motion) | Alat animasi web (lihat repo aslinya). |
 | [mrdoob/eventdispatcher.js](https://github.com/mrdoob/eventdispatcher.js) | belum dibedah — kegunaan belum terverifikasi |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) | - **260. Three.js** — Vonis: Indeks — daftar 18 alat animasi (post X); kandidat 3: Motion Canvas, Anime.js, Two.js |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) | Alat animasi web (lihat repo aslinya). |
 | [oneapi-src/level-zero](https://github.com/oneapi-src/level-zero) | belum dibedah — kegunaan belum terverifikasi |
 | [opencut-app/opencut](https://github.com/opencut-app/opencut) | belum dibedah — kegunaan belum terverifikasi |
 | [pmjoniak/geometrictools](https://github.com/pmjoniak/geometrictools) | belum dibedah — kegunaan belum terverifikasi |
@@ -348,7 +348,7 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) | belum dibedah — kegunaan belum terverifikasi |
 | [webmproject/libvpx](https://github.com/webmproject/libvpx) | belum dibedah — kegunaan belum terverifikasi |
 | [whaleyxbt/claude-motion](https://github.com/whaleyxbt/claude-motion) | Motion Remotion: motion design. |
-| [xikhar/papercraft](https://github.com/xikhar/papercraft) | Gaya pop-up papercraft buatan tangan, kit Three.js/2D + capture 9:16 (xikhar/papercraft MIT, terpasang 19 Des; still+demo 10,5 dtk diserahkan, demo divonis Hendra "Konyol" — jangan render/pakai lanjutan tanpa perintahnya |
+| [xikhar/papercraft](https://github.com/xikhar/papercraft) | Gaya pop-up papercraft buatan tangan, kit Three.js/2D + capture 9:16 (MIT). |
 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | belum dibedah — kegunaan belum terverifikasi |
 | [zulko/moviepy](https://github.com/zulko/moviepy) | MoviePy adalah library Python untuk video editing yaitu cuts, concatenations, title insertions, compositing, processing, dan custom effects dengan media diimpor jadi objek numpy agar tiap piksel bisa diakses. |
 
@@ -384,11 +384,11 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [fuficfac/fiction-to-comic-production](https://github.com/fuficfac/fiction-to-comic-production) | Codex skill for turning fiction prose into comic production packages |
 | [fuficfac/mempalace-mindsight](https://github.com/fuficfac/mempalace-mindsight) | MindSight — visual explorer for MemPalace. 3D mind tree, 2D force graph, semantic search, BYOK AI chat with palace-aware RAG. |
 | [gamefxai/reverse-animate-anything](https://github.com/gamefxai/reverse-animate-anything) | belum dibedah — kegunaan belum terverifikasi |
-| [gediminasurvila/telsiai-3d-site](https://github.com/gediminasurvila/telsiai-3d-site) | Situs 3D Telšiai, rujukan gaya pack; tanpa LICENSE, jangan push asetnya. |
+| [gediminasurvila/telsiai-3d-site](https://github.com/gediminasurvila/telsiai-3d-site) | Situs 3D Telšiai, rujukan gaya pack low-poly. |
 | [hbai-ltd/toonflow-app](https://github.com/hbai-ltd/toonflow-app) | belum dibedah — kegunaan belum terverifikasi |
 | [henney1000/3d-character-mocap-pipeline](https://github.com/henney1000/3d-character-mocap-pipeline) | Free end-to-end 2D-to-3D game character pipeline runnable directly in Gemini or locally on a PC (Windows, macOS, Linux, with optional NVIDIA CUDA GPU)... |
 | [jakisoft/skills](https://github.com/jakisoft/skills) | 17 skill animasi MIT; rekomendasi 4 belum dipasang. |
-| [kayquer/kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly) | Kit kota low-poly CC0 207 model; demo menunggu vonis. |
+| [kayquer/kit-cidade-lowpoly](https://github.com/kayquer/kit-cidade-lowpoly) | Kit kota low-poly CC0, 207 model. |
 | [kelano86/what-if-animation](https://github.com/kelano86/what-if-animation) | belum dibedah — kegunaan belum terverifikasi |
 | [khronosgroup/gltf-blender-io](https://github.com/khronosgroup/gltf-blender-io) | belum dibedah — kegunaan belum terverifikasi |
 | [khronosgroup/gltf-sample-viewer-release](https://github.com/khronosgroup/gltf-sample-viewer-release) | belum dibedah — kegunaan belum terverifikasi |
@@ -403,7 +403,7 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [nirholas/three-ws-retarget](https://github.com/nirholas/three-ws-retarget) | Canonicalize humanoid bone names and retarget animation clips onto any rig with @three-ws/retarget, then play them with its crossfading AnimationManag... |
 | [ozanzeng/blender-lpm-skill](https://github.com/ozanzeng/blender-lpm-skill) | Teknis Blender: lpm skill. |
 | [paperjs/paper.js](https://github.com/paperjs/paper.js) | belum dibedah — kegunaan belum terverifikasi |
-| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 gaya animasi 3D C++; gaya #503 dan #218 ACC. |
+| [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | 630 gaya animasi 3D C++ siap adaptasi. |
 | [phumwiwat/3d-inflate](https://github.com/phumwiwat/3d-inflate) | Turn PNG images (or any picture) into low-poly, game-ready 3D models using the |
 | [rawwerks/vibecad](https://github.com/rawwerks/vibecad) | belum dibedah — kegunaan belum terverifikasi |
 | [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill) | Use when producing 3D animation. Brief, preview, verify. |
@@ -457,7 +457,7 @@ Total **725 repo** terkelompok per kategori kegunaan: **461 repo video** di bagi
 | [thuann-vn/react-native-kit](https://github.com/thuann-vn/react-native-kit) | belum dibedah — kegunaan belum terverifikasi |
 | [touhid-hz/shooter-asset-library](https://github.com/touhid-hz/shooter-asset-library) | belum dibedah — kegunaan belum terverifikasi |
 | [user-attachments/assets](https://github.com/user-attachments/assets) | belum dibedah — kegunaan belum terverifikasi |
-| [wisdomabeladah/summer](https://github.com/wisdomabeladah/summer) | PARKIR BERBAYAR, jangan pakai tanpa ACC Hendra: environment kit. |
+| [wisdomabeladah/summer](https://github.com/wisdomabeladah/summer) | Environment kit untuk adegan 3D. |
 | [wordpress/openverse](https://github.com/wordpress/openverse) | belum dibedah — kegunaan belum terverifikasi |
 
 ## Naskah / cerita / ide konten — 17
